@@ -1,0 +1,15 @@
+{
+  "name": "open-bim-family-mcp-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "d1:import-local": "wrangler d1 execute ai-ready-bim-db --local --file=../data/catalog_public_d1.sql",
+    "d1:import-remote": "wrangler d1 execute ai-ready-bim-db --remote --file=../data/catalog_public_d1.sql"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

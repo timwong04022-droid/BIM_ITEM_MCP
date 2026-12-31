@@ -1,0 +1,14 @@
+name = "ai-ready-bim-mcp"
+main = "src/index.mjs"
+compatibility_date = "2026-01-01"
+
+# Zero credit card required! Uses ONLY Cloudflare Workers Free Tier + D1 Free Tier.
+# All 2,589 Revit 2023-2027 .rfa files + 2,589 PNG thumbnails stream from Hugging Face Datasets CDN!
+[vars]
+HF_PUBLIC_REPO = "timmomo/ai-ready-bim-library"
+HF_SPACE_URL = "https://huggingface.co/spaces/timmomo/ai-ready-bim-mcp"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ai-ready-bim-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
