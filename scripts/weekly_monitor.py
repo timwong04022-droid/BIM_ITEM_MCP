@@ -30,7 +30,7 @@ HF_DATASET = "timmomo/ai-ready-bim-library"
 HF_SPACE_URL = "https://huggingface.co/spaces/timmomo/ai-ready-bim-mcp"
 
 BIM_CATS = {"furniture", "lighting", "indoor", "electronics", "appliances", "industrial", "street", "nature", "architecture", "plants"}
-EXCLUDED_KEYWORDS = ("food", "fruit", "weapon", "sword", "gun", "skull", "toy", "rock", "boulder", "cliff", "mushroom", "bottle", "cup", "mug", "plate", "cutlery", "wine")
+EXCLUDED_KEYWORDS = ("food", "fruit", "weapon", "sword", "gun", "skull", "toy", "rock", "boulder", "cliff", "mushroom", "bottle", "cup", "mug", "plate", "cutlery", "wine", "wrench", "tape", "mask", "flashlight", "torch", "multimeter", "microscope", "pliers", "hammer", "screwdriver")
 
 
 def _http_get(url: str, headers: dict | None = None, timeout: int = 25, max_bytes: int | None = None):
